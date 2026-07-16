@@ -20,16 +20,16 @@ export default function KpiCard({ label, value, sub, trend, trendDir, icon: Icon
 
   return (
     <div
-      className={`card p-5 flex flex-col gap-3 border-l-4 ${ACCENT_BORDER[color] || ACCENT_BORDER.blue} ${
-        onClick ? 'cursor-pointer hover:shadow-panel transition-shadow' : ''
+      className={`card p-5 flex flex-col gap-3 border-l-4 card-interactive ${ACCENT_BORDER[color] || ACCENT_BORDER.blue} ${
+        onClick ? 'cursor-pointer' : ''
       }`}
       onClick={onClick}
     >
       <div className="flex items-start justify-between">
         <span className="metric-label">{label}</span>
         {Icon && (
-          <div className={`p-2 rounded-lg ${colorMap[color]}`}>
-            <Icon size={16} />
+          <div className={`p-2.5 rounded-xl ${colorMap[color]}`}>
+            <Icon size={18} />
           </div>
         )}
       </div>

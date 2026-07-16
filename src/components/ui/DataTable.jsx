@@ -50,7 +50,7 @@ export default function DataTable({ columns, data = [], onRowClick, searchable =
           />
         </div>
       )}
-      <div className="overflow-x-auto rounded-lg border" style={{ borderColor: 'var(--color-border)' }}>
+      <div className="overflow-x-auto rounded-xl border card" style={{ borderColor: 'var(--color-border)' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr>

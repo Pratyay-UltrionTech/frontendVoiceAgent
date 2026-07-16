@@ -4,7 +4,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-001',
     timestamp: '2026-07-15T09:12:34.000Z',
-    user: 'priya.sharma@sbi.co.in',
+    user: 'priya.sharma@bank.com',
     action: 'ML Model Inference',
     module: 'Conversion ML',
     customer: 'Priya Nair',
@@ -15,7 +15,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-002',
     timestamp: '2026-07-15T08:55:10.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'Voice Call Initiated',
     module: 'Engagement',
     customer: 'Rahul Sharma',
@@ -26,7 +26,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-003',
     timestamp: '2026-07-15T08:30:00.000Z',
-    user: 'admin@tara.sbi',
+    user: 'admin@tara.bank',
     action: 'Pipeline Run Triggered',
     module: 'Pipeline',
     customer: '—',
@@ -37,7 +37,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-004',
     timestamp: '2026-07-14T17:45:22.000Z',
-    user: 'raj.kumar@sbi.co.in',
+    user: 'raj.kumar@bank.com',
     action: 'Explainability Report Generated',
     module: 'Explainable AI',
     customer: 'Ananya Iyer',
@@ -48,7 +48,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-005',
     timestamp: '2026-07-14T16:20:05.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'WhatsApp Message Sent',
     module: 'Engagement',
     customer: 'Arjun Das',
@@ -59,7 +59,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-006',
     timestamp: '2026-07-14T14:10:33.000Z',
-    user: 'meera.iyer@sbi.co.in',
+    user: 'meera.iyer@bank.com',
     action: 'Customer 360 View Accessed',
     module: 'CRM',
     customer: 'Vikram Patel',
@@ -70,7 +70,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-007',
     timestamp: '2026-07-14T11:05:18.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'Repayment Model Inference',
     module: 'Repayment ML',
     customer: 'Meera Krishnan',
@@ -81,7 +81,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-008',
     timestamp: '2026-07-14T10:22:00.000Z',
-    user: 'priya.sharma@sbi.co.in',
+    user: 'priya.sharma@bank.com',
     action: 'Campaign Launched',
     module: 'Outreach',
     customer: '—',
@@ -92,7 +92,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-009',
     timestamp: '2026-07-13T15:40:00.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'Voice Session Completed',
     module: 'Voice AI',
     customer: 'Rahul Sharma',
@@ -103,7 +103,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-010',
     timestamp: '2026-07-13T12:18:44.000Z',
-    user: 'admin@tara.sbi',
+    user: 'admin@tara.bank',
     action: 'Model Retrain Requested',
     module: 'ML Ops',
     customer: '—',
@@ -114,7 +114,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-011',
     timestamp: '2026-07-13T09:30:12.000Z',
-    user: 'raj.kumar@sbi.co.in',
+    user: 'raj.kumar@bank.com',
     action: 'Product Recommendation',
     module: 'Product ML',
     customer: 'Sana Khan',
@@ -125,7 +125,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-012',
     timestamp: '2026-07-12T16:55:00.000Z',
-    user: 'meera.iyer@sbi.co.in',
+    user: 'meera.iyer@bank.com',
     action: 'Handoff Queue Review',
     module: 'Engagement',
     customer: 'Deepak Menon',
@@ -136,7 +136,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-013',
     timestamp: '2026-07-12T11:00:00.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'SMS Opt-out Processed',
     module: 'Engagement',
     customer: 'Rohan Gupta',
@@ -147,7 +147,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-014',
     timestamp: '2026-07-11T08:15:30.000Z',
-    user: 'admin@tara.sbi',
+    user: 'admin@tara.bank',
     action: 'Access Denied — Unauthorized Export',
     module: 'CRM',
     customer: '—',
@@ -158,7 +158,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-015',
     timestamp: '2026-07-10T14:05:55.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'Conversion Score Updated',
     module: 'Conversion ML',
     customer: 'Meera Krishnan',
@@ -169,7 +169,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-016',
     timestamp: '2026-07-09T10:30:00.000Z',
-    user: 'priya.sharma@sbi.co.in',
+    user: 'priya.sharma@bank.com',
     action: 'Lead Enrichment Batch',
     module: 'Pipeline',
     customer: '—',
@@ -180,7 +180,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-017',
     timestamp: '2026-07-08T17:22:11.000Z',
-    user: 'raj.kumar@sbi.co.in',
+    user: 'raj.kumar@bank.com',
     action: 'XAI Feature Attribution',
     module: 'Explainable AI',
     customer: 'Kavitha Reddy',
@@ -191,7 +191,7 @@ export const DUMMY_AUDIT_LOGS = [
   {
     audit_id: 'aud-018',
     timestamp: '2026-07-07T13:30:45.000Z',
-    user: 'system@tara.sbi',
+    user: 'system@tara.bank',
     action: 'Multi-Channel Orchestration',
     module: 'Engagement',
     customer: 'Deepak Menon',

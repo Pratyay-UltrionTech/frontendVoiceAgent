@@ -14,10 +14,10 @@ export function PageSpinner() {
 
 export function ErrorState({ message = 'Something went wrong', retry }) {
   return (
-    <div className="flex flex-col items-center justify-center h-48 gap-3 text-center">
-      <div className="text-2xl">⚠️</div>
-      <p className="text-sm text-neutral-500">{message}</p>
-      {retry && <button className="btn btn-secondary btn-sm" onClick={retry}>Try again</button>}
+    <div className="card flex flex-col items-center justify-center py-16 gap-4 text-center max-w-md mx-auto">
+      <div className="w-12 h-12 rounded-full bg-danger-500/10 flex items-center justify-center text-danger-500 text-xl">!</div>
+      <p className="text-sm" style={{ color: 'var(--color-text-secondary)' }}>{message}</p>
+      {retry && <button type="button" className="btn btn-secondary btn-sm" onClick={retry}>Try again</button>}
     </div>
   );
 }

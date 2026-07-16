@@ -362,7 +362,7 @@ export function mergeHandoffQueue(apiHandoffs) {
 /** Scripted voice-agent demo for Voice Console when Twilio bridge is unavailable. */
 export const DUMMY_VOICE_TRANSCRIPTS = {
   'demo-lead-001': [
-    { sender: 'agent', text: 'Namaste Priya ji, this is Raj from SBI. I am calling regarding a pre-approved Personal Loan offer tailored for you.', delayMs: 1200 },
+    { sender: 'agent', text: 'Namaste Priya ji, this is Raj from the bank. I am calling regarding a pre-approved Personal Loan offer tailored for you.', delayMs: 1200 },
     { sender: 'user', text: 'Yes, I was looking at loan options recently.', delayMs: 2800 },
     { sender: 'agent', text: 'Great. Based on your profile, you are eligible for up to ₹8.5 lakhs at 10.9% interest with flexible EMI options.', delayMs: 3200 },
     { sender: 'user', text: 'What documents would I need?', delayMs: 2400 },
@@ -371,7 +371,7 @@ export const DUMMY_VOICE_TRANSCRIPTS = {
     { sender: 'agent', text: 'Done. I have triggered the application link on WhatsApp. Thank you Priya ji, have a good day.', delayMs: 2800 },
   ],
   'demo-lead-002': [
-    { sender: 'agent', text: 'Hello Rahul, Raj here from SBI. We have a Gold Credit Card offer with zero annual fee for the first year.', delayMs: 1200 },
+    { sender: 'agent', text: 'Hello Rahul, Raj here from the bank. We have a Gold Credit Card offer with zero annual fee for the first year.', delayMs: 1200 },
     { sender: 'user', text: 'I already have two credit cards.', delayMs: 2000 },
     { sender: 'agent', text: 'Understood. This card offers 5X reward points on dining and fuel, plus lounge access — it complements existing cards well.', delayMs: 3400 },
     { sender: 'user', text: 'What is the credit limit?', delayMs: 1800 },
@@ -380,16 +380,16 @@ export const DUMMY_VOICE_TRANSCRIPTS = {
     { sender: 'agent', text: 'Email sent. I have noted your interest for follow-up on Monday.', delayMs: 2200 },
   ],
   'demo-lead-003': [
-    { sender: 'agent', text: 'Good afternoon Ananya ji, calling from SBI about your Premium Savings Plus upgrade eligibility.', delayMs: 1200 },
+    { sender: 'agent', text: 'Good afternoon Ananya ji, calling from the bank about your Premium Savings Plus upgrade eligibility.', delayMs: 1200 },
     { sender: 'user', text: 'I have been a customer for ten years.', delayMs: 2000 },
     { sender: 'agent', text: 'Exactly — loyal customers like you qualify for 7.1% interest on balances above ₹1 lakh, with free locker for one year.', delayMs: 3400 },
     { sender: 'user', text: 'That sounds good. Can I upgrade online?', delayMs: 2200 },
-    { sender: 'agent', text: 'Yes, via YONO app under Products → Savings Upgrade. I can also schedule a branch visit if you prefer.', delayMs: 3200 },
+    { sender: 'agent', text: 'Yes, via the mobile app under Products → Savings Upgrade. I can also schedule a branch visit if you prefer.', delayMs: 3200 },
     { sender: 'user', text: 'I will try the app first. Thank you.', delayMs: 2000 },
-    { sender: 'agent', text: 'Wonderful. Upgrade link is on its way via SMS. Thank you for banking with SBI.', delayMs: 2400 },
+    { sender: 'agent', text: 'Wonderful. Upgrade link is on its way via SMS. Thank you for banking with us.', delayMs: 2400 },
   ],
   'demo-lead-004': [
-    { sender: 'agent', text: 'Hello Vikram, this is SBI calling about opening a Digital Savings Account with instant video KYC.', delayMs: 1200 },
+    { sender: 'agent', text: 'Hello Vikram, the bank is calling about opening a Digital Savings Account with instant video KYC.', delayMs: 1200 },
     { sender: 'user', text: 'How long does KYC take?', delayMs: 1800 },
     { sender: 'agent', text: 'Video KYC takes about eight minutes. Account is active same day with virtual debit card.', delayMs: 3000 },
     { sender: 'user', text: 'I am busy right now.', delayMs: 1600 },
@@ -398,7 +398,7 @@ export const DUMMY_VOICE_TRANSCRIPTS = {
     { sender: 'agent', text: 'Link sent. We will follow up tomorrow morning. Have a good day Vikram.', delayMs: 2200 },
   ],
   'demo-lead-005': [
-    { sender: 'agent', text: 'Namaste Meera ji, Raj from SBI. You have a pre-qualified Recurring Deposit offer at 7.4% for 24 months.', delayMs: 1200 },
+    { sender: 'agent', text: 'Namaste Meera ji, Raj from the bank. You have a pre-qualified Recurring Deposit offer at 7.4% for 24 months.', delayMs: 1200 },
     { sender: 'user', text: 'What is the minimum amount?', delayMs: 1800 },
     { sender: 'agent', text: 'Minimum ₹1,000 per month. Based on your savings pattern, ₹5,000 monthly would build ₹1.3 lakhs with interest.', delayMs: 3400 },
     { sender: 'user', text: 'Can I start with ₹2,000?', delayMs: 1800 },
@@ -447,7 +447,7 @@ export const DUMMY_VOICE_OUTCOMES = {
 };
 
 const DEFAULT_VOICE_TRANSCRIPT = [
-  { sender: 'agent', text: 'Hello, this is Raj from SBI. I am calling with a personalised banking offer for you.', delayMs: 1200 },
+  { sender: 'agent', text: 'Hello, this is Raj from the bank. I am calling with a personalised banking offer for you.', delayMs: 1200 },
   { sender: 'user', text: 'Yes, please go ahead.', delayMs: 2000 },
   { sender: 'agent', text: 'Based on your profile, we have a tailored product recommendation. Would you like me to share the details?', delayMs: 3000 },
   { sender: 'user', text: 'Sure, tell me more.', delayMs: 1800 },
@@ -455,7 +455,7 @@ const DEFAULT_VOICE_TRANSCRIPT = [
 ];
 
 const DEFAULT_VOICE_OUTCOME = {
-  summary: 'Demo call completed. Customer engaged with the offer.',
+  summary: 'Call completed. Customer engaged with the offer.',
   sentiment: 'Neutral-Positive',
   duration: '1m 30s',
   reasoning: 'Simulated voice session — live Twilio bridge unavailable.',
@@ -470,7 +470,7 @@ export function getVoiceDemoTranscript(lead) {
   const product = lead?.recommended_product || 'Personal Loan';
   return DEFAULT_VOICE_TRANSCRIPT.map((line, idx) => {
     if (idx === 0 && line.sender === 'agent') {
-      return { ...line, text: `Hello ${name}, this is Raj from SBI. I am calling about your ${product} eligibility.` };
+      return { ...line, text: `Hello ${name}, this is Raj from the bank. I am calling about your ${product} eligibility.` };
     }
     return { ...line };
   });
@@ -480,8 +480,8 @@ export function getVoiceDemoOutcome(lead) {
   const id = lead?.lead_id || '';
   return DUMMY_VOICE_OUTCOMES[id] || {
     ...DEFAULT_VOICE_OUTCOME,
-    summary: `${lead?.full_name || 'Customer'} — ${lead?.recommended_product || 'product'} outreach completed (demo).`,
-    reasoning: `Demo simulation for ${lead?.profile_type || 'lead'} profile. Conversion probability ${Math.round((lead?.conversion_probability || 0.6) * 100)}%.`,
+    summary: `${lead?.full_name || 'Customer'} — ${lead?.recommended_product || 'product'} outreach completed.`,
+    reasoning: `Simulated session for ${lead?.profile_type || 'lead'} profile. Conversion probability ${Math.round((lead?.conversion_probability || 0.6) * 100)}%.`,
   };
 }
 

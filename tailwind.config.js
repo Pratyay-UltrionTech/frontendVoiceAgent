@@ -68,6 +68,7 @@ export default {
         card: 'var(--shadow-card)',
         panel: 'var(--shadow-panel)',
         dropdown: 'var(--shadow-dropdown)',
+        glow: 'var(--shadow-glow)',
       },
     },
   },

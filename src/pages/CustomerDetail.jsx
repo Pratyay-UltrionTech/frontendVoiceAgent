@@ -396,7 +396,7 @@ export default function CustomerDetail() {
       </button>
       <PageHeader
         title={name}
-        subtitle={isExternal ? 'Enriched External Lead' : 'Unified SBI Customer Profile'}
+        subtitle={isExternal ? 'Enriched External Lead' : 'Unified Bank Customer Profile'}
       />
 
       {/* Tabs */}

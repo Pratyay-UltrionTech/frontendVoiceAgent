@@ -5,7 +5,7 @@ export default function SectionPanel({ title, subtitle, actions, children, class
       {(title || actions) && (
         <div className="card-header">
           <div>
-            {title && <h3 className="text-sm font-semibold" style={{ color: 'var(--color-text-primary)' }}>{title}</h3>}
+            {title && <h3 className="text-sm font-semibold tracking-tight" style={{ color: 'var(--color-text-primary)' }}>{title}</h3>}
             {subtitle && <p className="text-xs mt-0.5" style={{ color: 'var(--color-text-secondary)' }}>{subtitle}</p>}
           </div>
           {actions && <div className="flex gap-2">{actions}</div>}

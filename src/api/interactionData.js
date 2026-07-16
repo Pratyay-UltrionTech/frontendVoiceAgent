@@ -279,7 +279,7 @@ export const DUMMY_INTERACTION_HISTORY = [
     summary: 'Customer replied STOP to opt out of SMS outreach.',
     reasoning: 'Consent withdrawn. Lead removed from SMS channel sequences.',
     transcript: [
-      { sender: 'agent', text: 'Open a Digital Savings Account today — zero balance, 6.5% interest. Apply: sbi.ly/save' },
+      { sender: 'agent', text: 'Open a Digital Savings Account today — zero balance, 6.5% interest. Apply via the bank mobile app.' },
       { sender: 'user', text: 'STOP' },
     ],
   },

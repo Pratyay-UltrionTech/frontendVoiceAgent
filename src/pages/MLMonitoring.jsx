@@ -207,14 +207,14 @@ export default function MLMonitoring() {
             const m = mergeMlModelInfo(null, dummyKey);
             const metrics = m.metrics || {};
             return (
-              <SectionPanel key={name} title={name} subtitle={`Algorithm: ${m.algorithm} (demo)`}>
+              <SectionPanel key={name} title={name} subtitle={`Algorithm: ${m.algorithm}`}>
                 <div className="space-y-6">
                   <div className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded px-2 py-1">
-                    Showing demo metrics — train model or check API connection for live data.
+                    Showing sample metrics — train model or check API connection for live data.
                   </div>
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold text-neutral-500 uppercase">Status</span>
-                    <Badge variant="green">Demo</Badge>
+                    <Badge variant="green">Sample</Badge>
                   </div>
                   <div className="bg-neutral-50 rounded p-4 space-y-2 text-xs">
                     <div className="flex justify-between"><span className="text-neutral-500">Train Samples:</span><span className="font-medium">{m.train_samples}</span></div>

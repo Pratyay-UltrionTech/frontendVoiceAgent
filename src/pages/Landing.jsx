@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import MarketingNav from '../components/marketing/MarketingNav';
 import MarketingFooter from '../components/marketing/MarketingFooter';
-import Silk from '../components/marketing/Silk';
+import SilkHeroBackground from '../components/marketing/SilkHeroBackground';
 
 const STATS = [
   { value: '360°', label: 'Unified customer view' },
@@ -54,21 +54,10 @@ const MODULES = [
 export default function Landing() {
   return (
     <div className="min-h-screen flex flex-col marketing-page">
-      <MarketingNav />
-
-      {/* Hero */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <Silk
-            speed={1.9}
-            scale={0.7}
-            color="#3920a0"
-            noiseIntensity={3.1}
-            rotation={0}
-          />
-        </div>
-        <div className="absolute inset-0 z-[1] bg-gradient-to-b from-[#3920a0]/40 via-[#1a0f3d]/60 to-[var(--color-app-bg)] pointer-events-none" />
-        <div className="relative z-10 max-w-6xl mx-auto px-6 pt-16 pb-24 md:pt-24 md:pb-32">
+      <SilkHeroBackground fadeToApp className="flex flex-col">
+        <MarketingNav variant="auth" />
+        <section className="relative overflow-hidden flex-1">
+        <div className="max-w-6xl mx-auto px-6 pt-8 pb-24 md:pt-12 md:pb-32">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium mb-6 bg-white/10 text-white border border-white/20 backdrop-blur-sm">
               <Zap size={12} />
@@ -83,7 +72,7 @@ export default function Landing() {
               and close with confidence — across voice, messaging, and AI-driven insights.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link to="/signup" className="btn-primary px-6 py-3 text-base">
+              <Link to="/signup" className="btn-primary px-6 py-3 text-base rounded-xl shadow-glow">
                 Start free trial
                 <ArrowRight size={18} />
               </Link>
@@ -114,7 +103,8 @@ export default function Landing() {
             </div>
           </div>
         </div>
-      </section>
+        </section>
+      </SilkHeroBackground>
 
       {/* Stats */}
       <section id="platform" className="border-y" style={{ borderColor: 'var(--color-border)', backgroundColor: 'var(--color-surface)' }}>
@@ -139,9 +129,9 @@ export default function Landing() {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             {CAPABILITIES.map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="card p-6 hover:shadow-panel transition-shadow">
-                <div className="w-11 h-11 rounded-lg bg-primary-50 dark:bg-primary-500/10 flex items-center justify-center mb-4">
-                  <Icon size={22} className="text-primary-500" />
+              <div key={title} className="card card-interactive p-6 group">
+                <div className="w-12 h-12 rounded-xl bg-primary-50 dark:bg-primary-500/10 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                  <Icon size={24} className="text-primary-500" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{title}</h3>
                 <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>{desc}</p>

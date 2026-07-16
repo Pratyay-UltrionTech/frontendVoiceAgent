@@ -61,9 +61,9 @@ function buildCompletedInteraction(call, durationMs) {
 
 /** Internal: generate sequential transcript lines for a simulated call. */
 const AGENT_OPENERS = [
-  (name, product) => `Namaste ${name} ji, this is TARA from SBI. I'm calling about a personalised ${product} offer tailored for you.`,
-  (name, product) => `Hello ${name}, TARA here from SBI. We have an exclusive ${product} offer available for you today.`,
-  (name, product) => `Good day ${name}! This is TARA, your SBI AI assistant. I'm reaching out about our ${product} programme.`,
+  (name, product) => `Namaste ${name} ji, this is TARA from the bank. I'm calling about a personalised ${product} offer tailored for you.`,
+  (name, product) => `Hello ${name}, TARA here from the bank. We have an exclusive ${product} offer available for you today.`,
+  (name, product) => `Good day ${name}! This is TARA, your bank AI assistant. I'm reaching out about our ${product} programme.`,
 ];
 const USER_RESPONSES = [
   'Yes, tell me more about this.',

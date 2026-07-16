@@ -105,10 +105,10 @@ export default function Dashboard() {
         {kpis.map(k => <KpiCard key={k.label} {...k} />)}
       </div>
 
-      {/* Demo Pipeline Control Panel */}
+      {/* Pipeline Control Panel */}
       <SectionPanel
-        title="Demo Pipeline Control Panel"
-        subtitle="Simulated scoring & analytics flow — demo mode for presentations"
+        title="Pipeline Control Panel"
+        subtitle="Simulated scoring and analytics flow for presentations"
       >
         <div className="flex flex-col md:flex-row md:items-end gap-6 pb-4">
           <div className="space-y-2">
@@ -189,7 +189,7 @@ export default function Dashboard() {
         {/* Live pipeline flow line */}
         <div className="mt-2 border-t border-neutral-100 pt-4">
           <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">
-            Pipeline Flow {demoRunning ? '(Live Demo)' : ''}
+            Pipeline Flow {demoRunning ? '(Live)' : ''}
           </div>
           <PipelineFlowLine
             steps={flowSteps}
@@ -203,7 +203,7 @@ export default function Dashboard() {
           <div className="mt-4 p-4 bg-emerald-50 border border-emerald-200 rounded-md space-y-2">
             <div className="flex items-center gap-2 text-emerald-800 font-semibold text-sm">
               <span className="h-2 w-2 rounded-full bg-emerald-500"></span>
-              <span>Demo pipeline complete (Success: {demoResult.success ? 'Yes' : 'No'})</span>
+              <span>Pipeline complete (Success: {demoResult.success ? 'Yes' : 'No'})</span>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2 pt-2">
               {demoResult.steps?.map((step) => (

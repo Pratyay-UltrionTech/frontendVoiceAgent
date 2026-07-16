@@ -100,12 +100,12 @@ export default function EngagementCenter() {
         </div>
       )}
 
-      {/* Demo notice */}
+      {/* Fallback data notice */}
       {(usingDemoLeads || usingDemoHandoffs) && (
         <div className="p-3 rounded-md text-xs text-amber-800 bg-amber-50 border border-amber-200 flex items-center gap-2">
           <AlertTriangle size={14} />
           <span>
-            Showing demo engagement data{usingDemoLeads ? ' for outreach queue' : ''}
+            Showing sample engagement data{usingDemoLeads ? ' for outreach queue' : ''}
             {usingDemoLeads && usingDemoHandoffs ? ' and' : ''}
             {usingDemoHandoffs ? ' RM handoffs' : ''} — live data appears after pipeline scoring.
           </span>
@@ -144,7 +144,7 @@ export default function EngagementCenter() {
           preview.isLoading
             ? 'Loading live leads from TARA…'
             : usingDemoLeads
-              ? 'Showing demo leads — live preview unavailable or still loading'
+              ? 'Showing sample leads — live preview unavailable or still loading'
               : 'Leads qualified for direct automated campaigns'
         }
       >
@@ -159,7 +159,7 @@ export default function EngagementCenter() {
       {handoffQueue.length > 0 && (
         <SectionPanel
           title="RM Direct Handoff Queue"
-          subtitle={usingDemoHandoffs ? 'Demo candidates waiting for agent assignment' : 'Qualified candidates waiting for agent assignment'}
+          subtitle={usingDemoHandoffs ? 'Sample candidates waiting for agent assignment' : 'Qualified candidates waiting for agent assignment'}
         >
           <div className="overflow-x-auto">
             <table className="w-full text-sm">

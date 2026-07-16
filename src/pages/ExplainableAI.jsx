@@ -168,7 +168,7 @@ export default function ExplainableAI() {
             {isDemoReport && (
               <div className="card p-3 text-xs text-amber-800 bg-amber-50 border border-amber-200 flex items-center gap-2">
                 <AlertCircle size={14} />
-                Demo explanation — run Explainability Pipeline to persist live reports for {selectedName}.
+                Sample explanation — run Explainability Pipeline to persist live reports for {selectedName}.
               </div>
             )}
             {/* Header */}

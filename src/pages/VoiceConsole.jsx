@@ -225,13 +225,13 @@ export default function VoiceConsole() {
           preview.isLoading
             ? 'Loading leads…'
             : VOICE_DEMO_MODE
-              ? 'Demo mode — scripted voice conversations'
+              ? 'Scripted voice conversations'
               : 'Trigger live voice outreach call'
         }
       >
         {VOICE_DEMO_MODE && (
           <div className="mb-3 px-2.5 py-2 rounded bg-amber-50 border border-amber-100 text-xs text-amber-800">
-            Voice bridge offline — using static demo transcripts and AI summaries.
+            Voice bridge offline — using static transcripts and AI summaries.
           </div>
         )}
         <div className="space-y-2 max-h-[500px] overflow-y-auto">
@@ -266,7 +266,7 @@ export default function VoiceConsole() {
             <p className="font-semibold text-neutral-700">Voice Workspace Idle</p>
             <p className="text-xs mt-1">
               {VOICE_DEMO_MODE
-                ? 'Select a customer to play a scripted AI voice conversation demo'
+                ? 'Select a customer to play a scripted AI voice conversation'
                 : 'Select a customer from the queue to start dialing via the Twilio voice bridge'}
             </p>
           </div>
@@ -280,12 +280,12 @@ export default function VoiceConsole() {
                 <div>
                   <div className="text-sm font-bold text-neutral-800">{activeCall?.full_name}</div>
                   <div className="text-xs text-neutral-400">
-                    {VOICE_DEMO_MODE ? 'SBI Voice Agent — Demo Simulation' : 'Dialing via SBI Voice System'}
+                    {VOICE_DEMO_MODE ? 'Bank Voice Agent — Simulation' : 'Dialing via Bank Voice System'}
                   </div>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                {VOICE_DEMO_MODE && <Badge variant="amber">DEMO</Badge>}
+                {VOICE_DEMO_MODE && <Badge variant="amber">SIMULATION</Badge>}
                 <Badge>{callStatus.toUpperCase()}</Badge>
                 {callStatus !== 'ended' ? (
                   <button className="btn btn-danger btn-sm" onClick={handleHangup}>
