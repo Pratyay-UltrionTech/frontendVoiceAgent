@@ -1,6 +1,9 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/layout/Layout';
+import Landing from './pages/Landing';
+import Login from './pages/Login';
+import Signup from './pages/Signup';
 import Dashboard from './pages/Dashboard';
 import InternalCustomers from './pages/InternalCustomers';
 import ExternalLeads from './pages/ExternalLeads';
@@ -21,8 +24,11 @@ import AuditDetail from './pages/AuditDetail';
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Layout />}>
-        <Route index element={<Dashboard />} />
+      <Route path="/" element={<Landing />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
+      <Route element={<Layout />}>
+        <Route path="dashboard" element={<Dashboard />} />
         <Route path="registry" element={<CustomerRegistry />} />
         <Route path="outreach" element={<OutreachPrograms />} />
         <Route path="outreach/:id" element={<OutreachDetail />} />

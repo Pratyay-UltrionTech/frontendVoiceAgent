@@ -1,13 +1,13 @@
 import React from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard, Users, Brain, Lightbulb,
-  MessageSquare, Phone, ChevronRight, Megaphone, Radio, History, Shield
+  MessageSquare, Phone, ChevronRight, Megaphone, Radio, History, Shield, LogOut,
 } from 'lucide-react';
 import taraLogo from '../../images/tara.png';
 
 const NAV = [
-  { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/registry', icon: Users, label: 'Customer Registry' },
   { to: '/outreach', icon: Megaphone, label: 'Outreach Programs' },
   { to: '/ml', icon: Brain, label: 'ML Monitoring' },
@@ -20,6 +20,8 @@ const NAV = [
 ];
 
 export default function Sidebar({ collapsed, onToggle }) {
+  const navigate = useNavigate();
+
   return (
     <aside
       className={`flex flex-col h-full bg-surface-sidebar border-r transition-all duration-200 shrink-0 ${
@@ -50,7 +52,7 @@ export default function Sidebar({ collapsed, onToggle }) {
           <NavLink
             key={to}
             to={to}
-            end={to === '/'}
+            end={to === '/dashboard'}
             className={({ isActive }) =>
               `sidebar-item ${isActive ? 'sidebar-item-active' : ''} ${collapsed ? 'justify-center px-2' : ''}`
             }
@@ -61,9 +63,19 @@ export default function Sidebar({ collapsed, onToggle }) {
         ))}
       </nav>
 
-      {/* Collapse toggle */}
-      <div className="px-2 py-3" style={{ borderTop: '1px solid var(--color-border-subtle)' }}>
+      {/* Footer */}
+      <div className="px-2 py-3 flex flex-col gap-0.5" style={{ borderTop: '1px solid var(--color-border-subtle)' }}>
         <button
+          type="button"
+          onClick={() => navigate('/login')}
+          className={`sidebar-item w-full text-danger-500 hover:text-danger-600 dark:hover:text-danger-400 ${collapsed ? 'justify-center px-2' : ''}`}
+          title="Log out"
+        >
+          <LogOut size={18} className="shrink-0" />
+          {!collapsed && <span className="truncate">Log out</span>}
+        </button>
+        <button
+          type="button"
           onClick={onToggle}
           className="sidebar-item w-full justify-center"
           title={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
