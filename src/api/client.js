@@ -1,11 +1,24 @@
 import axios from 'axios';
 
-// In dev, Vite proxies /api → http://localhost:8000 (axios uses relative URLs).
-// EventSource cannot use the Vite proxy reliably — use API_BASE_URL for SSE.
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL
-  || (import.meta.env.DEV ? 'http://localhost:8000' : '');
+// Production backend (Azure App Service). Override with VITE_API_BASE_URL in .env for local/dev.
+const PRODUCTION_API_BASE_URL =
+  'https://voiceagent-cxhkdsdcfcbkbcg2.centralindia-01.azurewebsites.net';
 
-const BASE_URL = import.meta.env.VITE_API_BASE_URL || '';
+function resolveApiBaseUrl() {
+  if (import.meta.env.VITE_API_BASE_URL) {
+    return import.meta.env.VITE_API_BASE_URL;
+  }
+  if (import.meta.env.DEV) {
+    return 'http://localhost:8000';
+  }
+  return PRODUCTION_API_BASE_URL;
+}
+
+// In dev, Vite proxies /api → http://localhost:8000 when using relative URLs.
+// EventSource cannot use the Vite proxy reliably — use API_BASE_URL for SSE.
+export const API_BASE_URL = resolveApiBaseUrl();
+
+const BASE_URL = resolveApiBaseUrl();
 
 export const api = axios.create({
   baseURL: BASE_URL,
